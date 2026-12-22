@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Finds the electrical substations within 2 km of a cell site by road, and the route to each.
+Finds the electrical substations within 2 km of a cell site by road, and the route to each to determine if it's possible to switch from generator to grid.
 
 ## Steps
 
