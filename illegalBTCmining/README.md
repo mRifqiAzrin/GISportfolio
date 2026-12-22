@@ -12,7 +12,7 @@ Narrows down where an illegal Bitcoin mining operation could be, using two or th
 4. Extract the commercial buildings inside the search area and measure their distance to the centre.
 5. Find the nearest substation, since mining needs a large power supply.
 
-`2point.model3` and `3point.model3` are the QGIS models. `miner_hunter.html` is an interactive map version.
+`2point.model3` and `3point.model3` are the QGIS models.
 
 ## Output
 
@@ -24,4 +24,4 @@ Narrows down where an illegal Bitcoin mining operation could be, using two or th
 
 ![Three-point analysis](images/3point.png)
 
-*Interactive map, run with made-up cell sites and OpenStreetMap buildings and substations.*
+*Shown in an interactive map version (not included), run with made-up cell sites and OpenStreetMap buildings and substations.*
