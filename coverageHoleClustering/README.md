@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Groups weak-signal measurement points into coverage holes and estimates how many people live inside each one.
+Groups weak-signal measurement points into coverage holes because weak-signals in close proximity tend to be caused by single source and estimates how many people live inside each one.
 
 ## Steps
 
