@@ -10,6 +10,30 @@ All three start the same way: lay a hexagon grid over the city, keep the hexagon
 | `B_transit_equidistance.model3` | Finds bus stops with a balanced travel distance to every cluster along the bus network |
 | `C_maximal_covering.model3` | Maximal covering location problem: picks sites that bring the most under-served people within reach |
 
+## Steps
+
+1. Lay a hexagon grid over the city and count the people aged 60 and over in each hexagon.
+2. Keep the dense hexagons that are too far from a care centre, a clinic or hospital, and a day centre.
+3. Pick locations with one of the models:
+   - **A:** cluster the hexagons, join the cluster centres into a polygon and search around its centroid.
+   - **B:** cluster the hexagons near the bus network, then search around the stops with the most balanced travel distance to every cluster.
+   - **C:** choose the candidate sites that together reach the most under-served people.
+4. For A and B, list the unused land and government or community buildings inside the search area.
+
+## Outputs
+
+**Model A**
+
+![Model A result for Ipoh](images/modelA.png)
+
+**Model B**
+
+![Model B result for Ipoh](images/modelB.png)
+
+**Model C**
+
+![Model C result for Ipoh](images/modelC.png)
+
 ## Set up
 
 1. Open **Processing > Toolbox**.
